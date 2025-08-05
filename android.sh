@@ -1,11 +1,5 @@
 #!/bin/bash
-export http_proxy=http://127.0.0.1:10887;export https_proxy=http://127.0.0.1:10887;
-export JAVA_HOME="/Users/davy/Library/Java/JavaVirtualMachines/jdk-17.0.15.jdk/Contents/Home"
-export ANDROID_SDK_ROOT="/Users/davy/Library/Android/sdk"
-export ANDROID_NDK_ROOT="/Users/davy/Library/Android/sdk/ndk/22.1.7171670"
-export ANDROID_NDK_HOME="/Users/davy/Library/Android/sdk/ndk/22.1.7171670"
-#export ANDROID_NDK_ROOT="/Users/davy/Library/Android/sdk/ndk/25.2.9519653"
-#export ANDROID_NDK_HOME="/Users/davy/Library/Android/sdk/ndk/25.2.9519653"
+
 if [[ -z ${ANDROID_SDK_ROOT} ]]; then
   echo -e "\n(*) ANDROID_SDK_ROOT not defined\n"
   exit 1
