@@ -48,6 +48,10 @@ public class FFmpegKit {
     private FFmpegKit() {
     }
 
+    public static String getVersion(){
+        return "1.0.1";
+    }
+
     /**
      * <p>Synchronously executes FFmpeg with arguments provided.
      *
